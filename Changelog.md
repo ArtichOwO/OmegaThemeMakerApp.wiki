@@ -1,4 +1,4 @@
-### `v1.0`
+### `v2.0`
 - [Vue.js](https://vuejs.org) + [VueX](https://vuex.vuejs.org) implementation
 - Web version now available
 - New color editor
